@@ -1,0 +1,24 @@
+
+export default function Seller() {
+  return (
+    <main>
+      <h1>Veyora Market Seller Center</h1>
+
+      <p>Start your business with Veyora Market.</p>
+
+      <h2>Seller Services</h2>
+
+      <ul>
+        <li>Apply to Become a Seller</li>
+        <li>Add New Products</li>
+        <li>Manage Your Products</li>
+        <li>View Customer Orders</li>
+        <li>Track Your Sales</li>
+      </ul>
+
+      <button>
+        Apply Now
+      </button>
+    </main>
+  );
+}
